@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garage Wehrli Stéphan · Mécanique auto à Laneuveville-devant-Nancy</title>
+<meta name="description" content="Garage Wehrli Stéphan, atelier de réparation automobile au 141 rue Lucien Galtier à Laneuveville-devant-Nancy (54). Entretien, freins, embrayage, pneus, diagnostic. Réservez votre créneau en ligne ou appelez le 03 83 51 37 20.">
+<meta name="theme-color" content="#0B1730">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Garage Wehrli Stéphan · Laneuveville-devant-Nancy">
+<meta property="og:description" content="Un garage de quartier, les mains dedans. Entretien, freins, embrayage, pneus, diagnostic. Réservation en ligne.">
+<meta property="og:image" content="media/hero-poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%231B3A6B'/%3E%3Cpath d='M24 7l15 8.500v17L24 41 9 32.500v-17Z' fill='none' stroke='%23F2B820' stroke-width='3.500' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='24' r='6' fill='none' stroke='%23F2B820' stroke-width='3.500'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js');</script>
+<noscript><style>.loader{display:none!important}</style></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Big+Shoulders+Stencil+Display:wght@800;900&family=Hanken+Grotesk:wght@400;500;700&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Garage Wehrli Stéphan",
+  "description": "Atelier de réparation automobile à Laneuveville-devant-Nancy : entretien, freinage, embrayage, pneus, diagnostic.",
+  "telephone": "+33383513720",
+  "image": "media/hero-poster.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "141 Rue Lucien Galtier",
+    "postalCode": "54410",
+    "addressLocality": "Laneuveville-devant-Nancy",
+    "addressRegion": "Grand Est",
+    "addressCountry": "FR"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 48.6647087, "longitude": 6.2173079 },
+  "hasMap": "https://www.google.com/maps/place/Wehrli+St%C3%A9phan/@48.6647087,6.2173079,17z/data=!4m6!3m5!1s0x47949904791450c9:0x6dba8329c8ca6be1!8m2!3d48.6647087!4d6.2173079!16s%2Fg%2F1tfvrwq0",
+  "areaServed": ["Laneuveville-devant-Nancy", "Nancy", "Meurthe-et-Moselle"]
+}
+</script>
+</head>
+<body>
+
+<!-- ===== Sprite d'icônes dessinées ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-oil" viewBox="0 0 48 48"><path d="M24 5C24 5 11 20 11 30a13 13 0 0 0 26 0C37 20 24 5 24 5Z"/><path d="M17.5 31a6.5 6.5 0 0 0 6.5 6.5"/></symbol>
+    <symbol id="i-brake" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="5"/><circle cx="24" cy="12" r="1.6"/><circle cx="34.4" cy="18" r="1.6"/><circle cx="34.4" cy="30" r="1.6"/><circle cx="24" cy="36" r="1.6"/><circle cx="13.6" cy="30" r="1.6"/><circle cx="13.6" cy="18" r="1.6"/><path d="M37 6.5c5 3 8 8 8.4 14"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 48 48"><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="4"/><path d="M24 5v6M24 37v6M5 24h6M37 24h6M10.6 10.6l4.2 4.2M33.2 33.2l4.2 4.2M37.4 10.6l-4.2 4.2M14.8 33.2l-4.2 4.2"/></symbol>
+    <symbol id="i-tire" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19"/><circle cx="24" cy="24" r="11"/><circle cx="24" cy="24" r="3"/><path d="M24 5v4M24 39v4M5 24h4M39 24h4M10.6 10.6l2.8 2.8M34.6 34.6l2.8 2.8M37.4 10.6l-2.8 2.8M13.4 34.6l-2.8 2.8"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 48 48"><path d="M21 4h6v6h-6zM19 10h10v8H19z"/><path d="M16 18h16v9H16zM19 27v9h10v-9"/><path d="M24 36v4q0 4 5 4"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 48 48"><path d="M24 5a13 13 0 0 1 7.5 23.6V33h-15v-4.4A13 13 0 0 1 24 5Z"/><path d="M17 38h14M20 43h8"/><path d="M20.5 28l3.5-7 3.5 7"/></symbol>
+    <symbol id="i-diag" viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="27" rx="4"/><path d="M10 23h7l3-9 5 17 4-12 2 4h7"/><path d="M17 43h14M24 36v7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="35" rx="3"/><path d="M17 8V5h14v3"/><path d="M17 25l5 5 9-10M17 37h14"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 48 48"><path d="M33 4.5a11 11 0 0 0-10 15L6.5 36a4.2 4.2 0 0 0 5.9 5.9L28.800 25.500A11 11 0 0 0 43.500 15l-7 7-5.500-1.500L29.500 15l7-7A11 11 0 0 0 33 4.500Z"/></symbol>
+    <symbol id="i-nut" viewBox="0 0 48 48"><path d="M24 4l17 10v20L24 44 7 34V14Z"/><circle cx="24" cy="24" r="8"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.2 6.8.8-5 4.700 1.300 6.700L12 17.500 6 20.900l1.300-6.700-5-4.700 6.800-.8Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===== Loader : rideau métallique ===== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__curtain">
+    <div class="loader__slats"></div>
+    <div class="loader__center">
+      <span class="patch patch--lg"><span class="patch__top">Garage</span><span class="patch__main">Wehrli</span><span class="patch__bot">Stéphan · Laneuveville</span></span>
+      <svg class="gauge" id="loaderGauge" viewBox="0 0 200 150" role="presentation"><g class="gauge__ticks"></g><path class="gauge__red" d=""/><line class="gauge__needle" x1="100" y1="95" x2="100" y2="28"/><circle cx="100" cy="95" r="7" class="gauge__hub"/></svg>
+      <p class="loader__count"><span id="loaderNum">0</span><small>%</small></p>
+      <p class="loader__msg">On lève le rideau</p>
+    </div>
+    <div class="loader__bar"><i></i></div>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"><i></i></div>
+<div class="cursor" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-nut"/></svg><span></span></div>
+
+<!-- ===== Navigation ===== -->
+<header class="nav" id="nav">
+  <a class="nav__logo" href="#top" aria-label="Garage Wehrli Stéphan : retour en haut de page">
+    <span class="patch patch--sm"><span class="patch__main">Wehrli</span><span class="patch__bot">Garage</span></span>
+  </a>
+  <nav class="nav__links" aria-label="Navigation principale">
+    <a href="#atelier">L'atelier</a>
+    <a href="#parcours">Le parcours</a>
+    <a href="#prestations">Prestations</a>
+    <a href="#avis">Avis</a>
+    <a href="#acces">Accès</a>
+  </nav>
+  <a class="btn btn--fil btn--sm magnetic nav__cta" href="#reserver"><span>Réserver</span></a>
+  <button class="nav__burger" id="burger" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="nav__burger-bars" aria-hidden="true"><i></i><i></i></span>
+    <span class="sr-only">Ouvrir le menu</span>
+  </button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="menu__slats" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <nav class="menu__nav" aria-label="Menu mobile">
+    <a href="#atelier"><b>01</b>L'atelier</a>
+    <a href="#parcours"><b>02</b>Le parcours</a>
+    <a href="#prestations"><b>03</b>Prestations</a>
+    <a href="#avis"><b>04</b>Avis</a>
+    <a href="#reserver"><b>05</b>Réserver</a>
+    <a href="#acces"><b>06</b>Accès</a>
+  </nav>
+  <a class="menu__tel" href="tel:+33383513720">03 83 51 37 20</a>
+</div>
+
+<a class="fab" href="tel:+33383513720" aria-label="Appeler le garage au 03 83 51 37 20">
+  <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Appeler</span>
+</a>
+
+<main id="main">
+
+<!-- ===== 1. HERO ===== -->
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="hero__media">
+    <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="media/hero-poster.jpg" aria-hidden="true" tabindex="-1">
+      <source src="media/hero.mp4" type="video/mp4">
+    </video>
+    <div class="hero__tint"></div>
+    <div class="hero__twill"></div>
+  </div>
+  <div class="hero__word" aria-hidden="true">Atelier</div>
+
+  <div class="hero__fg" aria-hidden="true">
+    <svg class="fg fg--wrench" data-speed="-0.35"><use href="#i-wrench"/></svg>
+    <svg class="fg fg--nut" data-speed="-0.15"><use href="#i-nut"/></svg>
+    <svg class="fg fg--gear" data-speed="-0.5"><use href="#i-gear"/></svg>
+  </div>
+
+  <div class="hero__content wrap">
+    <p class="hero__kicker"><span>Atelier de réparation automobile</span><span>Laneuveville-devant-Nancy</span></p>
+    <h1 class="hero__title" id="h1">
+      <span class="line"><span class="split" data-hero-split>Garage</span></span>
+      <span class="line line--fil"><span class="split" data-hero-split>Wehrli</span><span class="hero__tag" data-hero-fade>Stéphan</span></span>
+    </h1>
+    <p class="hero__lead" data-hero-fade>Un bruit, un voyant, un doute&nbsp;? Posez la voiture chez nous&nbsp;: on regarde sous le capot, on vous explique, et on répare.</p>
+    <div class="hero__cta" data-hero-fade>
+      <a class="btn btn--fil magnetic" href="#reserver"><span>Réserver un créneau</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn--ghost magnetic" href="tel:+33383513720"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>03 83 51 37 20</span></a>
+    </div>
+  </div>
+
+  <a class="plate plate--hero" href="#acces" data-hero-fade aria-label="Adresse : 141 rue Lucien Galtier, Laneuveville-devant-Nancy">
+    <span class="plate__n">141</span>
+    <span class="plate__t">Rue Lucien Galtier<small>54410 Laneuveville-devant-Nancy</small></span>
+  </a>
+
+  <a class="hero__scroll" href="#atelier" aria-label="Descendre vers l'atelier"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-nut"/></svg><span>Défiler</span></a>
+</section>
+
+<!-- ===== 2. BANDES (marquee) ===== -->
+<section class="bands" aria-hidden="true">
+  <div class="band band--fil"><div class="band__track">
+    <span>Entretien</span><i>✦</i><span>Vidange</span><i>✦</i><span>Freins</span><i>✦</i><span>Embrayage</span><i>✦</i><span>Transmission</span><i>✦</i><span>Pneus</span><i>✦</i><span>Bougies</span><i>✦</i><span>Électricité</span><i>✦</i><span>Diagnostic</span><i>✦</i>
+  </div></div>
+  <div class="band band--bleu"><div class="band__track" data-reverse>
+    <span>Les mains dedans</span><i>●</i><span>Laneuveville-devant-Nancy</span><i>●</i><span>141 rue Lucien Galtier</span><i>●</i><span>03 83 51 37 20</span><i>●</i><span>Les mains dedans</span><i>●</i><span>Laneuveville-devant-Nancy</span><i>●</i>
+  </div></div>
+</section>
+
+<!-- ===== 3. L'ATELIER ===== -->
+<section class="garage s-creme" id="atelier" aria-labelledby="h-atelier">
+  <svg class="flap" style="color:#0B1730" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <div class="wrap garage__grid">
+    <div class="garage__txt">
+      <p class="eyebrow eyebrow--dark"><b>01</b> L'atelier</p>
+      <h2 class="h2" id="h-atelier" data-split>Un garage de quartier, pas un showroom.</h2>
+      <p class="garage__lead" data-scrub>Au 141 rue Lucien Galtier, il n'y a pas de vitrine rutilante&nbsp;: une grande porte d'atelier, une porte en bois, et un garagiste de quartier. On regarde votre voiture comme on regarde un vrai problème&nbsp;: posément, les mains dedans, et en vous expliquant ce qu'on trouve.</p>
+      <ul class="garage__chips">
+        <li>Atelier de réparation automobile</li>
+        <li>Mécanique générale</li>
+        <li>Réservation en ligne</li>
+      </ul>
+    </div>
+    <figure class="garage__fig">
+      <div class="frame" data-circle>
+        <div class="frame__kb"><img data-parallax src="media/p8985462.jpg" alt="Mécanicien en bleu de travail à côté d'une voiture blanche dans un atelier bien rangé" width="1400" height="933" loading="lazy"></div>
+      </div>
+      <figcaption class="sticker" data-float>
+        <svg class="ico" aria-hidden="true"><use href="#i-nut"/></svg>
+        <span>48°39′ N<br>6°13′ E</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===== 4. CAPOT : vidéo qui s'ouvre en écrou ===== -->
+<section class="capot" aria-label="Sous le capot">
+  <div class="capot__pin">
+    <div class="capot__media">
+      <video class="capot__video" muted loop playsinline preload="metadata" poster="media/atelier-poster.jpg" aria-hidden="true" tabindex="-1" data-lazyvideo>
+        <source src="media/atelier.mp4" type="video/mp4">
+      </video>
+      <div class="capot__shade"></div>
+    </div>
+    <h2 class="capot__title" aria-label="On ouvre le capot">
+      <span class="capot__t capot__t--1">On ouvre</span>
+      <span class="capot__t capot__t--2">le capot</span>
+    </h2>
+    <p class="capot__after">Sous le capot, on ne devine pas&nbsp;: <em>on regarde.</em></p>
+  </div>
+</section>
+
+<!-- ===== 5. PARCOURS (section pinnée) ===== -->
+<section class="story s-nuit" id="parcours" aria-labelledby="h-parcours">
+  <svg class="flap" style="color:#15120F" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <div class="story__pin">
+    <header class="story__head wrap">
+      <p class="eyebrow"><b>02</b> Le parcours</p>
+      <h2 class="h2 h2--sm" id="h-parcours">Le voyage d'une voiture</h2>
+    </header>
+    <div class="story__gauge" aria-hidden="true">
+      <svg class="gauge" id="storyGauge" viewBox="0 0 200 150"><g class="gauge__ticks"></g><path class="gauge__red" d=""/><line class="gauge__needle" x1="100" y1="95" x2="100" y2="28"/><circle cx="100" cy="95" r="7" class="gauge__hub"/></svg>
+      <p class="story__num"><span id="storyNum">01</span><small>/05</small></p>
+    </div>
+
+    <ol class="steps">
+      <li class="step">
+        <div class="step__txt">
+          <span class="step__no" aria-hidden="true">01</span>
+          <h3>Vous racontez</h3>
+          <p>Le bruit à froid, la vibration à 90, le voyant qui s'allume le mardi. Plus vous décrivez, plus on gagne de temps. Et si vous ne savez pas décrire&nbsp;: tant pis, on écoute quand même.</p>
+        </div>
+        <figure class="step__photo"><img src="media/p8985462.jpg" alt="Le mécanicien accueille un véhicule dans l'atelier" width="1400" height="933" loading="lazy" style="object-position:20% 50%"></figure>
+      </li>
+      <li class="step">
+        <div class="step__txt">
+          <span class="step__no" aria-hidden="true">02</span>
+          <h3>On regarde</h3>
+          <p>Voiture sur le pont, lampe en main. On cherche la cause plutôt que le symptôme&nbsp;: ce qui claque, ce qui fuit, ce qui s'use. Chaque voiture a son histoire, on commence par la lire.</p>
+        </div>
+        <figure class="step__photo"><img src="media/p8985615.jpg" alt="Mécanicien qui inspecte le dessous d'une voiture sur un pont élévateur" width="1400" height="933" loading="lazy"></figure>
+      </li>
+      <li class="step">
+        <div class="step__txt">
+          <span class="step__no" aria-hidden="true">03</span>
+          <h3>On vous explique</h3>
+          <p>Ce qui est urgent, ce qui peut attendre, ce que ça coûte. Les conseils se donnent à voix haute, au comptoir ou à côté de la voiture. La décision reste la vôtre.</p>
+        </div>
+        <figure class="step__photo"><img src="media/p8985457.jpg" alt="Mécanicien souriant penché sur un moteur capot ouvert" width="1400" height="933" loading="lazy"></figure>
+      </li>
+      <li class="step">
+        <div class="step__txt">
+          <span class="step__no" aria-hidden="true">04</span>
+          <h3>On répare</h3>
+          <p>Démontage, remplacement, réglages. Les mains dedans, une pièce après l'autre, jusqu'à ce que ça tourne rond. Un moteur sur son support, c'est un puzzle qu'on remet dans le bon ordre.</p>
+        </div>
+        <figure class="step__photo"><img src="media/p8985518.jpg" alt="Mécanicien en bleu de travail qui manipule un moteur sur un support d'atelier" width="1400" height="933" loading="lazy"></figure>
+      </li>
+      <li class="step">
+        <div class="step__txt">
+          <span class="step__no" aria-hidden="true">05</span>
+          <h3>Essai, clés, au revoir</h3>
+          <p>On vérifie, on roule, on rend les clés. Et si quelque chose vous inquiète en repartant, vous savez où sonner&nbsp;: 141, la porte en bois.</p>
+        </div>
+        <figure class="step__photo"><img src="media/p8985606.jpg" alt="Contrôle des organes sous la voiture avant restitution" width="1400" height="933" loading="lazy"></figure>
+      </li>
+    </ol>
+    <div class="story__ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- ===== 6. PRESTATIONS (défilement horizontal) ===== -->
+<section class="services s-denim" id="prestations" aria-labelledby="h-presta">
+  <svg class="flap" style="color:#0B1730" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <div class="services__pin">
+    <header class="services__head wrap">
+      <p class="eyebrow"><b>03</b> Prestations</p>
+      <h2 class="h2 h2--sm" id="h-presta" data-split>Ce qu'on vous répare</h2>
+      <p class="services__note">Chaque voiture est un cas particulier&nbsp;: les tarifs sont donnés <strong>sur devis</strong>, après avoir regardé. Appelez, on vous répond.</p>
+    </header>
+    <div class="services__track" id="track">
+      <article class="card" data-tilt><figure class="card__photo"><img src="media/s-vidange.jpg" alt="Un mécanicien verse de l'huile moteur neuve dans un moteur" width="760" height="507" loading="lazy" style="object-position:50% 50%"></figure><span class="card__no">N° 01</span><svg class="ico ico--xl" aria-hidden="true"><use href="#i-oil"/></svg><h3>Entretien &amp; vidange</h3><p>Huile, filtres, niveaux, courroies à surveiller. La routine qui évite les grosses factures.</p><span class="card__tag">Tarif sur devis</span><span class="glare"></span></article>
+      <article class="card" data-tilt><figure class="card__photo"><img src="media/s-freins.jpg" alt="Un mécanicien en bleu de travail contrôle un frein à disque sur une voiture levée" width="760" height="507" loading="lazy" style="object-position:60% 50%"></figure><span class="card__no">N° 02</span><svg class="ico ico--xl" aria-hidden="true"><use href="#i-brake"/></svg><h3>Freinage</h3><p>Plaquettes, disques, liquide. Ce qui vous arrête mérite qu'on s'y attarde.</p><span class="card__tag">Tarif sur devis</span><span class="glare"></span></article>
+      <article class="card" data-tilt><figure class="card__photo"><img src="media/s-boite.jpg" alt="Une boîte de vitesses démontée sur un support d'atelier" width="760" height="507" loading="lazy" style="object-position:50% 50%"></figure><span class="card__no">N° 03</span><svg class="ico ico--xl" aria-hidden="true"><use href="#i-gear"/></svg><h3>Embrayage &amp; transmission</h3><p>Pédale qui patine, claquement dans les virages&nbsp;: embrayage, cardans, boîte de vitesses.</p><span class="card__tag">Tarif sur devis</span><span class="glare"></span></article>
+      <article class="card" data-tilt><figure class="card__photo"><img src="media/s-pneus.jpg" alt="Un mécanicien en bleu de travail roule un pneu devant une voiture sur le pont" width="760" height="507" loading="lazy" style="object-position:55% 50%"></figure><span class="card__no">N° 04</span><svg class="ico ico--xl" aria-hidden="true"><use href="#i-tire"/></svg><h3>Pneus &amp; roues</h3><p>Montage, équilibrage, crevaison, pression. Ce qui vous relie à la route.</p><span class="card__tag">Tarif sur devis</span><span class="glare"></span></article>
+      <article class="card" data-tilt><figure class="card__photo"><img src="media/s-moteur.jpg" alt="Un mécanicien en bleu de travail inspecte un moteur, capot ouvert" width="760" height="507" loading="lazy" style="object-position:55% 35%"></figure><span class="card__no">N° 05</span><svg class="ico ico--xl" aria-hidden="true"><use href="#i-plug"/></svg><h3>Moteur &amp; allumage</h3><p>Bougies, fuites, voyant moteur, ratés. On cherche la cause avant de changer une pièce.</p><span class="card__tag">Tarif sur devis</span><span class="glare"></span></article>
+      <article class="card" data-tilt><figure class="card__photo"><img src="media/s-elec.jpg" alt="Batterie de voiture branchée sur des câbles de démarrage dans le compartiment moteur" width="760" height="507" loading="lazy" style="object-position:50% 50%"></figure><span class="card__no">N° 06</span><svg class="ico ico--xl" aria-hidden="true"><use href="#i-bulb"/></svg><h3>Électricité &amp; éclairage</h3><p>Ampoules, batterie, démarreur, compteur de vitesse capricieux&nbsp;: le petit courant, les gros soucis.</p><span class="card__tag">Tarif sur devis</span><span class="glare"></span></article>
+      <article class="card" data-tilt><figure class="card__photo"><img src="media/s-diag.jpg" alt="Une valise de diagnostic électronique tenue à la main dans une voiture" width="760" height="507" loading="lazy" style="object-position:50% 50%"></figure><span class="card__no">N° 07</span><svg class="ico ico--xl" aria-hidden="true"><use href="#i-diag"/></svg><h3>Diagnostic</h3><p>On lit les codes, puis on vérifie sur la voiture. La valise propose, l'atelier dispose.</p><span class="card__tag">Tarif sur devis</span><span class="glare"></span></article>
+      <article class="card" data-tilt><figure class="card__photo"><img src="media/s-controle.jpg" alt="Un 4x4 blanc sur un pont élévateur, préparé avant le contrôle technique" width="760" height="507" loading="lazy" style="object-position:50% 60%"></figure><span class="card__no">N° 08</span><svg class="ico ico--xl" aria-hidden="true"><use href="#i-check"/></svg><h3>Avant le contrôle technique</h3><p>On passe en revue les points qui font échouer, pour y aller l'esprit tranquille.</p><span class="card__tag">Tarif sur devis</span><span class="glare"></span></article>
+      <article class="card card--cta">
+        <span class="card__no">N° 09</span>
+        <h3>Votre souci n'est pas dans la liste&nbsp;?</h3>
+        <p>Les voitures ont plus d'imagination que nos étiquettes. Racontez-nous.</p>
+        <a class="btn btn--fil magnetic" href="#reserver"><span>Réserver</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+    <div class="services__bar" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<!-- ===== 7. CHIFFRES ===== -->
+<section class="chiffres s-fil" aria-labelledby="h-chiffres">
+  <svg class="flap" style="color:#1B3A6B" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <svg class="chiffres__gear" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-gear"/></svg>
+  <div class="wrap">
+    <p class="eyebrow eyebrow--dark"><b>04</b> Les chiffres, les vrais</p>
+    <h2 class="h2 h2--sm" id="h-chiffres" data-split>Pas de promesses en l'air.</h2>
+    <ul class="chiffres__list">
+      <li><span class="num"><span data-count="4.1" data-dec="1">0</span><small>/5</small></span><span class="lbl">note moyenne des clients sur Google</span></li>
+      <li><span class="num"><span data-count="52">0</span></span><span class="lbl">avis publiés sur Google Maps</span></li>
+      <li><span class="num"><span data-count="2011" data-from="1990" data-sep="no">0</span></span><span class="lbl">année de la fiche du garage dans l'annuaire AlloGarage</span></li>
+      <li><span class="num"><span data-count="141">0</span></span><span class="lbl">le numéro de la porte où sonner, rue Lucien Galtier</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 8. GALERIE ===== -->
+<section class="galerie s-graisse" id="galerie" aria-labelledby="h-galerie">
+  <svg class="flap" style="color:#F2B820" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <div class="wrap">
+    <header class="galerie__head">
+      <p class="eyebrow"><b>05</b> L'atelier en images</p>
+      <h2 class="h2" id="h-galerie" data-split>Les mains dedans</h2>
+    </header>
+    <div class="mosaic">
+      <button class="g" type="button" style="--ar:4/3" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/p8985462.jpg" alt="Mécanicien en bleu de travail près d'une voiture blanche" width="1400" height="933" loading="lazy"></span><span class="g__cap">Sur le pont</span></button>
+      <button class="g" type="button" style="--ar:3/4" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/p8985457.jpg" alt="Mécanicien souriant devant un moteur, capot ouvert" width="1400" height="933" loading="lazy" style="object-position:30% 50%"></span><span class="g__cap">Sous le capot</span></button>
+      <button class="g" type="button" style="--ar:1/1" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/p8985518.jpg" alt="Moteur sur un support d'atelier" width="1400" height="933" loading="lazy" style="object-position:70% 50%"></span><span class="g__cap">Un moteur sur son support</span></button>
+      <button class="g" type="button" style="--ar:3/4" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/p8985615.jpg" alt="Mécanicien qui regarde sous une voiture levée" width="1400" height="933" loading="lazy" style="object-position:60% 50%"></span><span class="g__cap">Le dessous des cartes</span></button>
+      <button class="g" type="button" style="--ar:4/3" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/p6870300.jpg" alt="Gros plan sur un disque de frein et son étrier" width="1200" height="800" loading="lazy"></span><span class="g__cap">Disque &amp; étrier</span></button>
+      <button class="g" type="button" style="--ar:1/1" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/p8985511.jpg" alt="Mécanicien en bleu qui inspecte un bloc moteur" width="1400" height="933" loading="lazy" style="object-position:55% 50%"></span><span class="g__cap">Au démontage</span></button>
+      <button class="g" type="button" style="--ar:3/5" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/p8985606.jpg" alt="Contrôle sous la voiture" width="1400" height="933" loading="lazy" style="object-position:40% 50%"></span><span class="g__cap">Rien ne reste caché</span></button>
+      <button class="g" type="button" style="--ar:16/10" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/p8985459.jpg" alt="Mécanicien en bleu de travail tenant un bidon d'huile moteur" width="1200" height="800" loading="lazy"></span><span class="g__cap">Huile &amp; niveaux</span></button>
+      <button class="g" type="button" style="--ar:16/9" data-cursor="Voir"><span class="g__frame"><img data-parallax src="media/atelier-poster.jpg" alt="Mécanicien au travail sur un moteur dans un atelier enfumé" width="1400" height="788" loading="lazy"></span><span class="g__cap">Au boulot</span></button>
+    </div>
+  </div>
+</section>
+
+<dialog class="lightbox" id="lightbox" aria-label="Galerie photo agrandie">
+  <button class="lightbox__close" type="button" aria-label="Fermer">✕</button>
+  <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Photo précédente">‹</button>
+  <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Photo suivante">›</button>
+</dialog>
+
+<!-- ===== 9. AVIS ===== -->
+<section class="avis s-creme" id="avis" aria-labelledby="h-avis">
+  <svg class="flap" style="color:#15120F" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <div class="wrap">
+    <header class="avis__head">
+      <div>
+        <p class="eyebrow eyebrow--dark"><b>06</b> Ils sont passés par là</p>
+        <h2 class="h2" id="h-avis" data-split>Ce qu'on en dit</h2>
+      </div>
+      <div class="avis__score" role="img" aria-label="Note moyenne de 4,1 sur 5 d'après 52 avis Google">
+        <span class="avis__big">4,1</span>
+        <div>
+          <span class="stars" aria-hidden="true"><span class="stars__bg"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span class="stars__fg" style="--w:82%"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span></span>
+          <p>52 avis sur Google Maps</p>
+        </div>
+      </div>
+    </header>
+
+    <div class="avis__rail" id="rail" tabindex="0" aria-label="Avis clients, faites défiler horizontalement">
+      <article class="quote">
+        <svg class="quote__mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28c0-9 4-16 13-19l2 4c-5 2-7 5-7 9h6v13H6Zm22 0c0-9 4-16 13-19l2 4c-5 2-7 5-7 9h6v13H28Z"/></svg>
+        <p class="quote__stars" aria-label="5 étoiles sur 5">★★★★★</p>
+        <blockquote><p>Garagiste respectueux et professionnel. Problème de compteur de vitesse sur ma Mégane 1, on m'a donné tous les conseils qu'il fallait afin que je puisse régler mon soucis.</p></blockquote>
+        <footer><b>Arlong F.</b><span>Avis Google · mars 2024</span></footer>
+      </article>
+      <article class="quote">
+        <svg class="quote__mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28c0-9 4-16 13-19l2 4c-5 2-7 5-7 9h6v13H6Zm22 0c0-9 4-16 13-19l2 4c-5 2-7 5-7 9h6v13H28Z"/></svg>
+        <p class="quote__stars" aria-label="5 étoiles sur 5">★★★★★</p>
+        <blockquote><p>J'ai eu la chance de faire mon apprentissage mécanique […] grâce à ses compétences, sa gentillesse et son dévouement. Je n'oublierai jamais tout ce qu'il m'a appris.</p></blockquote>
+        <footer><b>Laurent G.</b><span>Ancien apprenti · Avis Google, octobre 2025</span></footer>
+      </article>
+      <article class="quote quote--empty">
+        <svg class="quote__mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 28c0-9 4-16 13-19l2 4c-5 2-7 5-7 9h6v13H6Zm22 0c0-9 4-16 13-19l2 4c-5 2-7 5-7 9h6v13H28Z"/></svg>
+        <p class="quote__stars" aria-hidden="true">☆☆☆☆☆</p>
+        <blockquote><p>Cette place est pour vous. Un bruit réglé, un conseil utile, un client rassuré&nbsp;: dites-le, ça compte.</p></blockquote>
+        <a class="link" href="https://www.google.com/maps/place/Wehrli+St%C3%A9phan/@48.6647087,6.2173079,17z/data=!4m8!3m7!1s0x47949904791450c9:0x6dba8329c8ca6be1!8m2!3d48.6647087!4d6.2173079!9m1!1b1!16s%2Fg%2F1tfvrwq0" target="_blank" rel="noopener">Écrire mon avis sur Google</a>
+      </article>
+      <article class="quote quote--all">
+        <p class="quote__big">Tous les avis,<br>sans filtre.</p>
+        <p>Le vrai, c'est sur Google&nbsp;: 52 avis, bons et moins bons, à lire en entier.</p>
+        <a class="btn btn--ink magnetic" href="https://www.google.com/maps/place/Wehrli+St%C3%A9phan/@48.6647087,6.2173079,17z/data=!4m8!3m7!1s0x47949904791450c9:0x6dba8329c8ca6be1!8m2!3d48.6647087!4d6.2173079!9m1!1b1!16s%2Fg%2F1tfvrwq0" target="_blank" rel="noopener"><span>Lire les 52 avis</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </article>
+    </div>
+    <div class="avis__ctrl">
+      <button type="button" class="round" id="railPrev" aria-label="Avis précédent"><svg class="ico" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-arrow"/></svg></button>
+      <button type="button" class="round" id="railNext" aria-label="Avis suivant"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 10. RÉSERVATION ===== -->
+<section class="resa s-nuit" id="reserver" aria-labelledby="h-resa">
+  <svg class="flap" style="color:#EEE5D1" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <div class="wrap resa__grid">
+    <div class="resa__intro">
+      <p class="eyebrow"><b>07</b> Poser la voiture</p>
+      <h2 class="h2" id="h-resa" data-split>Réservez votre créneau</h2>
+      <p class="resa__lead">Remplissez la fiche, on vous prépare un récapitulatif prêt à envoyer. Pas de compte à créer, pas de plateforme&nbsp;: une fiche, un coup de fil, c'est réglé.</p>
+      <a class="bigtel magnetic" href="tel:+33383513720" aria-label="Appeler le 03 83 51 37 20">
+        <svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>
+        <span>03 83 51 37 20</span>
+      </a>
+      <div class="checklist">
+        <h3>Avant de venir</h3>
+        <ul>
+          <li>La carte grise du véhicule</li>
+          <li>Le carnet d'entretien, s'il existe</li>
+          <li>Le symptôme en une phrase&nbsp;: quand, à froid ou à chaud, à quelle vitesse</li>
+          <li>La clé de l'écrou antivol, si vos roues en ont un</li>
+          <li>Un numéro où vous joindre dans la journée</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="resa__paper">
+      <form class="fiche" id="ficheForm" novalidate>
+        <div class="fiche__top">
+          <span class="fiche__title">Ordre de réparation</span>
+          <span class="fiche__no" id="ficheNo">N° ____</span>
+        </div>
+
+        <div class="field">
+          <label for="f-nom">Votre nom</label>
+          <input id="f-nom" name="nom" type="text" autocomplete="name" required placeholder="Prénom Nom">
+          <p class="err" data-err="nom" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="f-tel">Téléphone</label>
+          <input id="f-tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required placeholder="06 12 34 56 78">
+          <p class="err" data-err="tel" role="alert"></p>
+        </div>
+        <div class="field field--2">
+          <div>
+            <label for="f-veh">Véhicule</label>
+            <input id="f-veh" name="veh" type="text" required placeholder="Marque, modèle, année">
+            <p class="err" data-err="veh" role="alert"></p>
+          </div>
+          <div>
+            <label for="f-immat">Immatriculation <i>(facultatif)</i></label>
+            <input id="f-immat" name="immat" type="text" placeholder="AB-123-CD" autocapitalize="characters">
+          </div>
+        </div>
+
+        <fieldset class="field">
+          <legend>Pour quoi venez-vous&nbsp;?</legend>
+          <div class="chips" id="motifs">
+            <label class="chip"><input type="checkbox" name="motif" value="Entretien / vidange"><span>Entretien, vidange</span></label>
+            <label class="chip"><input type="checkbox" name="motif" value="Freinage"><span>Freinage</span></label>
+            <label class="chip"><input type="checkbox" name="motif" value="Embrayage / transmission"><span>Embrayage</span></label>
+            <label class="chip"><input type="checkbox" name="motif" value="Pneus / roues"><span>Pneus</span></label>
+            <label class="chip"><input type="checkbox" name="motif" value="Moteur / voyant"><span>Moteur, voyant</span></label>
+            <label class="chip"><input type="checkbox" name="motif" value="Électricité / éclairage"><span>Électricité</span></label>
+            <label class="chip"><input type="checkbox" name="motif" value="Diagnostic"><span>Diagnostic</span></label>
+            <label class="chip"><input type="checkbox" name="motif" value="Contrôle technique"><span>Avant contrôle technique</span></label>
+            <label class="chip"><input type="checkbox" name="motif" value="Autre"><span>Autre</span></label>
+          </div>
+          <p class="err" data-err="motif" role="alert"></p>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Jour souhaité</legend>
+          <div class="days" id="days"></div>
+          <p class="err" data-err="jour" role="alert"></p>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Créneau</legend>
+          <div class="chips chips--2">
+            <label class="chip"><input type="radio" name="creneau" value="matin" checked><span>Matin</span></label>
+            <label class="chip"><input type="radio" name="creneau" value="après-midi"><span>Après-midi</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="f-msg">Le symptôme, en quelques mots <i>(facultatif)</i></label>
+          <textarea id="f-msg" name="msg" rows="3" placeholder="Ex. : claquement à droite dans les virages, voyant moteur orange…"></textarea>
+        </div>
+
+        <button class="btn btn--fil btn--block magnetic" type="submit"><span>Préparer ma fiche</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <p class="fiche__fine">Aucune donnée n'est envoyée ni enregistrée par ce site&nbsp;: la fiche se prépare sur votre appareil.</p>
+      </form>
+
+      <div class="ticket" id="ticket" hidden aria-live="polite">
+        <div class="ticket__paper">
+          <p class="ticket__head">Garage Wehrli Stéphan<br><small>141 rue Lucien Galtier · 54410 Laneuveville-devant-Nancy</small></p>
+          <pre class="ticket__body" id="ticketBody"></pre>
+          <p class="ticket__warn"><strong>Pas encore envoyée.</strong> Pour que le garage la voie, appelez ou transmettez la fiche avec l'un des boutons ci-dessous.</p>
+        </div>
+        <div class="ticket__actions">
+          <a class="btn btn--fil magnetic" id="actCall" href="tel:+33383513720"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><span>Appeler pour confirmer</span></a>
+          <a class="btn btn--ghost magnetic" id="actSms" href="#" hidden><span>Envoyer par SMS</span></a>
+          <a class="btn btn--ghost magnetic" id="actMail" href="#" hidden><span>Envoyer par e-mail</span></a>
+          <button class="btn btn--ghost magnetic" id="actShare" type="button" hidden><span>Partager</span></button>
+          <button class="btn btn--ghost magnetic" id="actCopy" type="button"><span>Copier la fiche</span></button>
+          <button class="btn btn--ghost magnetic" id="actIcs" type="button"><span>Ajouter à mon agenda</span></button>
+          <button class="link link--light" id="actEdit" type="button">← Modifier la fiche</button>
+        </div>
+        <p class="ticket__note" id="actNote" role="status"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 11. ACCÈS ===== -->
+<section class="acces s-creme" id="acces" aria-labelledby="h-acces">
+  <svg class="flap" style="color:#0B1730" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <div class="wrap acces__grid">
+    <div class="acces__info">
+      <p class="eyebrow eyebrow--dark"><b>08</b> Nous trouver</p>
+      <h2 class="h2" id="h-acces" data-split>On sonne au 141</h2>
+      <div class="plate plate--big" role="group" aria-label="Adresse du garage">
+        <span class="plate__n">141</span>
+        <span class="plate__t">Rue Lucien Galtier<small>54410 Laneuveville-devant-Nancy</small></span>
+      </div>
+      <ul class="acces__list">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+33383513720">03 83 51 37 20</a></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg><a href="https://www.google.com/maps/dir/?api=1&amp;destination=48.6647087,6.2173079" target="_blank" rel="noopener">Calculer mon itinéraire</a></li>
+      </ul>
+      <div class="hours" id="hours">
+        <h3>Horaires</h3>
+        <p id="hoursMsg">Les horaires ne sont pas affichés en ligne&nbsp;: un coup de fil au <a href="tel:+33383513720">03 83 51 37 20</a> et vous savez quand passer.</p>
+        <table id="hoursTable" hidden><tbody></tbody></table>
+      </div>
+    </div>
+    <div class="acces__map">
+      <div class="map" data-tilt-soft>
+        <iframe title="Carte Google Maps : Garage Wehrli Stéphan, 141 rue Lucien Galtier, Laneuveville-devant-Nancy" src="https://maps.google.com/maps?q=141+Rue+Lucien+Galtier,+54410+Laneuveville-devant-Nancy&amp;z=16&amp;hl=fr&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <i class="crop crop--tl"></i><i class="crop crop--tr"></i><i class="crop crop--bl"></i><i class="crop crop--br"></i>
+      </div>
+      <a class="btn btn--ink magnetic" href="https://www.google.com/maps/place/Wehrli+St%C3%A9phan/@48.6647087,6.2173079,17z/data=!4m6!3m5!1s0x47949904791450c9:0x6dba8329c8ca6be1!8m2!3d48.6647087!4d6.2173079!16s%2Fg%2F1tfvrwq0" target="_blank" rel="noopener"><span>Ouvrir dans Google Maps</span><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="foot s-nuit">
+  <svg class="flap" style="color:#EEE5D1" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"><path class="flap__fill" d="M0 0H100V4L50 12L0 4Z"/><path class="flap__stitch" d="M0 2.600L50 10.200L100 2.600"/></svg>
+  <div class="wrap foot__top">
+    <div class="foot__col">
+      <h3>Garage Wehrli Stéphan</h3>
+      <p>141 rue Lucien Galtier<br>54410 Laneuveville-devant-Nancy</p>
+      <p><a href="tel:+33383513720">03 83 51 37 20</a></p>
+    </div>
+    <nav class="foot__col" aria-label="Pied de page">
+      <h3>Le site</h3>
+      <a class="ul" href="#atelier">L'atelier</a>
+      <a class="ul" href="#prestations">Prestations</a>
+      <a class="ul" href="#avis">Avis</a>
+      <a class="ul" href="#reserver">Réserver</a>
+    </nav>
+    <div class="foot__col">
+      <h3>Sur la toile</h3>
+      <a class="ul" href="https://www.google.com/maps/place/Wehrli+St%C3%A9phan/@48.6647087,6.2173079,17z/data=!4m6!3m5!1s0x47949904791450c9:0x6dba8329c8ca6be1!8m2!3d48.6647087!4d6.2173079!16s%2Fg%2F1tfvrwq0" target="_blank" rel="noopener">Google Maps &amp; avis</a>
+      <a class="ul" href="https://www.allogarage.fr/garages/details-garage-Garage-Wehrli-Stephan-28430.html" target="_blank" rel="noopener">AlloGarage</a>
+    </div>
+    <a class="totop magnetic" href="#top" aria-label="Retour en haut"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-nut"/></svg><span>Haut</span></a>
+  </div>
+  <div class="foot__giant" aria-hidden="true"><span>Wehrli</span></div>
+  <div class="wrap foot__bottom">
+    <p>© <span id="year">2026</span> Garage Wehrli Stéphan. Photos et vidéos d'illustration&nbsp;: Pexels.</p>
+    <p class="foot__stitch" aria-hidden="true"></p>
+  </div>
+</footer>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
